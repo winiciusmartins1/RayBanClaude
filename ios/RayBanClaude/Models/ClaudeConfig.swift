@@ -63,7 +63,8 @@ struct ClaudeConfig: Codable, Equatable {
     var hasDirectKey: Bool { anthropicAPIKey.hasPrefix("sk-ant-") && anthropicAPIKey.count >= 20 }
 
     static let defaultPort = 18790
-    static let supportedLanguages: [(code: String, name: String)] = [
+        static let supportedLanguages: [(code: String, name: String)] = [
+        ("pt-BR", "Português (Brasil)"),
         ("de-DE", "Deutsch"), ("de-AT", "Deutsch (Österreich)"), ("de-CH", "Deutsch (Schweiz)"),
         ("en-US", "English (US)"), ("en-GB", "English (UK)"), ("fr-FR", "French"),
         ("es-MX", "Spanish (Mexico)"), ("es-US", "Spanish (US)"), ("es-ES", "Spanish (Spain)"),("it-IT", "Italian"), ("tr-TR", "Turkish"), ("pl-PL", "Polish"),
