@@ -13,13 +13,21 @@ enum WakeWord {
     }
 
     /// Word sequences (already normalized: lowercase, no accents)
+      /// Word sequences (already normalized: lowercase, no accents)
     static let phrases: [[String]] = [
         ["hey", "claude"], ["hey", "cloud"], ["hey", "claud"], ["hey", "klaud"], ["hey", "clod"], ["hey", "klod"],
         ["hey", "claudi"], ["hey", "klaudi"],
         ["oye", "claude"], ["oye", "claud"], ["oye", "clod"], ["oye", "claudi"], ["ey", "claude"], ["ei", "claude"], ["hola", "claude"],
         ["hi", "claude"], ["hallo", "claude"], ["hello", "claude"], ["ok", "claude"], ["okay", "claude"], ["he", "claude"], ["hei", "claude"],
+        ["oi", "claude"], ["ei", "claudio"], ["oi", "claudio"], ["hey", "claudio"], ["ei", "cloud"], ["ei", "clode"], ["oi", "clode"], ["ei", "claudia"],
         ["claudi"], ["klaudi"], ["claudie"], ["klaudie"], ["clodi"], ["glaudi"],
     ]
+
+    /// Helps the speech recognizer spell these words correctly
+    static let contextualStrings = ["Hey Claude", "Ei Claude", "Oi Claude", "Oye Claude", "Claude", "Claudi"]
+
+    /// Display text in the app
+    static let displayName = "“Hey Claude”, “Ei Claude” ou “Oi Claude”"
 
     /// Helps the speech recognizer spell these words correctly
     static let contextualStrings = ["Hey Claude", "Oye Claude", "Claude", "Claudi"]
