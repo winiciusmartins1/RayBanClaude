@@ -13,7 +13,6 @@ enum WakeWord {
     }
 
     /// Word sequences (already normalized: lowercase, no accents)
-      /// Word sequences (already normalized: lowercase, no accents)
     static let phrases: [[String]] = [
         ["hey", "claude"], ["hey", "cloud"], ["hey", "claud"], ["hey", "klaud"], ["hey", "clod"], ["hey", "klod"],
         ["hey", "claudi"], ["hey", "klaudi"],
@@ -28,12 +27,6 @@ enum WakeWord {
 
     /// Display text in the app
     static let displayName = "“Hey Claude”, “Ei Claude” ou “Oi Claude”"
-
-    /// Helps the speech recognizer spell these words correctly
-    static let contextualStrings = ["Hey Claude", "Oye Claude", "Claude", "Claudi"]
-
-    /// Display text in the app
-    static let displayName = "“Hey Claude”, “Oye Claude” or “Claudi”"
 
     static func normalize(_ word: String) -> String {
         word.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "en_US")).lowercased()
